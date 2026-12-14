@@ -26,14 +26,14 @@ Everything is one Python file, `objects_of_amaredon.py`. There is nothing to com
 
 ## Install
 
-1. Download `objects_of_amaredon.py`, for example to your **Downloads** folder.
+1. Download `objects_of_amaredon.py`, or clone this repository.
 2. Open **Terminal** and run:
 
    ```
-   python3 ~/Downloads/objects_of_amaredon.py --install
+   python3 [path to objects_of_amaredon.py] --install
    ```
 
-   (If you saved the file somewhere else, drag it onto the Terminal window to fill in its path.)
+   Replace `[path to objects_of_amaredon.py]` with where the file is on your Mac. The easiest way is to type `python3 `, drag the file onto the Terminal window to fill in its path, and then type ` --install`.
 3. Wait about a minute while it sets up. When it's done, **Objects of Amaredon** opens on its own.
 
 The app is installed in the **Applications** folder inside your home folder (`~/Applications`). From now on you can start it from Spotlight, Launchpad or Finder, and drag it to your Dock to keep it there.
@@ -61,7 +61,7 @@ Everything saves automatically. Clicking an object shows it in Finder, and **Exp
 2. Run the install command again with the new file:
 
    ```
-   python3 ~/Downloads/objects_of_amaredon.py --install
+   python3 [path to objects_of_amaredon.py] --install
    ```
 
 Your levels, keywords, exceptions and theme are kept.
